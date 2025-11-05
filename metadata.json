@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of AI CV Skill Analyzer",
+  "description": "A CV management and skill analysis platform for hiring managers. Upload candidate CVs, leverage Gemini to extract and categorize skills, and manage your talent pool efficiently.",
+  "requestFramePermissions": []
+}
